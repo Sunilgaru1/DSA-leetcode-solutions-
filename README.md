@@ -49,6 +49,8 @@
 - LC 1352. Product of the Last K Numbers
 - LC 3934. Smallest Unique Subarray
 - LC 3360. Stone Removal Game
+- LC 2262. Total Appeal of A String
+
 
 
 
